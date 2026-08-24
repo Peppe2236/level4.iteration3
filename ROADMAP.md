@@ -56,14 +56,14 @@ Refactor the existing Terraform configuration to use reliable AWS lookups while 
 - [x] record DMC-036 safe-plan evidence
 - [x] record DMC-037 apply and live-verification evidence
 
-## Phase 6 – GitHub release 🔄
+## Phase 6 – GitHub release ✅
 
-- [ ] inspect the complete staged diff
-- [ ] run the final Terraform, Bash, Markdown, and secret checks
-- [ ] commit the Iteration 3 implementation and documentation
-- [ ] push the reviewed commit to GitHub
-- [ ] inspect the repository through GitHub
-- [ ] confirm that no local inputs or infrastructure state were published
+- [x] inspect the complete staged diff
+- [x] run the final Terraform, Bash, Markdown, and secret checks
+- [x] commit the Iteration 3 implementation and documentation
+- [x] push the reviewed commit to GitHub
+- [x] inspect the repository through GitHub
+- [x] confirm that no local inputs or infrastructure state were published
 
 ## Later improvements ⏳
 
